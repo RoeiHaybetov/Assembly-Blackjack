@@ -518,8 +518,7 @@ proc redraw_bmp
 endp redraw_bmp
 
 ;============================================================
-; proc redraw_bmp
-; Description : Redraws BMP without resetting video mode
+; proc redraw_bmpbroke
 ;============================================================
 proc redraw_bmpbroke
     push bp
